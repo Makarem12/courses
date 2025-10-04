@@ -1,0 +1,101 @@
+/* Container for form and image */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  gap: 40px;
+  flex-wrap: wrap; /* ensures stacking on small screens */
+}
+
+/* Login form section */
+.login {
+  margin-left: 40px;
+  margin-top: 50px;
+  max-width: 700px;
+  margin-bottom: 100px;
+  padding: 70px;
+  border: 1px solid #ddd; /* light gray border */
+  border-radius: 12px;     /* optional: makes corners rounded */
+  background-color: #fff;  /* optional: ensures white background */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03); /* subtle shadow */
+}
+
+
+/* Login heading */
+.login h1 {
+  margin-bottom: 20px;
+}
+
+/* Input groups */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 10px 7px;
+  font-size: 20px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-bottom: 2px solid #2e4878;
+}
+
+/* Submit button */
+button[type="submit"] {
+  background-color: #2e4878;
+  color: white;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #22365a;
+}
+
+/* Image container */
+.login-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 300px;
+}
+
+.login-image img {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  margin-bottom: 27px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .login {
+    margin: 0;
+  }
+
+  .login-image {
+    margin-top: 20px;
+  }
+}

@@ -1,0 +1,115 @@
+/* Container for the entire register section (form + image) */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* full viewport height */
+  gap: 60px; /* space between form and image */
+  padding: 20px;
+  background-color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* The form container */
+.register {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 400px; /* limit form width */
+  margin-left: 40px; /* small space from left */
+  height: auto; /* allow form height to adjust */
+}
+
+/* The form box inside .register */
+.register form {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 320px;
+}
+
+/* Form group spacing */
+.form-group {
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label styling */
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Inputs with underline style */
+.form-group input {
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 8px 4px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+  outline: none;
+  background: transparent;
+}
+
+/* Underline color changes on focus */
+.form-group input:focus {
+  border-bottom-color: #2e4878; /* your chosen blue color */
+}
+
+/* Submit button style */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #2e4878; /* same blue */
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #1f3461;
+}
+
+/* Container for the image next to the form */
+.register-image {
+  max-width: 700px; /* Increased from 450px */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-image img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .register-container {
+    flex-direction: column;
+    height: auto;
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .register {
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  .register-image {
+    margin-top: 30px;
+    max-width: 100%;
+  }
+}

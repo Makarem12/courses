@@ -1,0 +1,48 @@
+/* Header.css */
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: white;
+}
+
+.logo-container {
+  margin-right: 40px;
+}
+
+.logo {
+  height: 80px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 60px;
+}
+.nav-links a {
+  color: gray;
+  text-decoration: none;
+  font-weight: 500;
+}
+.auth-buttons {
+  display: flex;
+  gap: 80px;
+  margin-left: 40px;
+}
+
+.auth-btn {
+  padding: 8px 16px;
+  border: 2px solid orange;
+  background-color: transparent;
+  color: orange;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.auth-btn:hover {
+  background-color: orange;
+  color: white;
+}

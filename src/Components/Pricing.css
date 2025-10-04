@@ -1,0 +1,94 @@
+
+
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 40px;
+  /* background-color: #f5f5f5; */
+  font-family: Arial, sans-serif;
+  flex-wrap: wrap; /* Optional: allows wrapping on smaller screens */
+}
+
+
+
+.pricing-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.small-card {
+  width: 250px;
+}
+
+.big-card {
+  width: 300px;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.price-section {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  background-color: #FF8B36;
+  color: white;
+}
+
+.price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  /* color: #222; */
+}
+
+.tax-note {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+.card-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.choose-plan-btn {
+  background-color: white;
+  color: #FF8B36;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #FF8B36;
+ margin-left: 14px;
+ margin-right: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+
+
+.program-name {
+  background-color: white;
+  color: #FF8B36;
+  padding: 10px;
+  width: 100%;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  text-align: center;
+  margin-bottom: 20px;
+}

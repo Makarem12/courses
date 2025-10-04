@@ -1,0 +1,111 @@
+.trainer-profile-card {
+  max-width: 400px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.trainer-top {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.trainer-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.trainer-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.trainer-header {
+  margin-bottom: 15px;
+}
+
+.trainer-name {
+  font-size: 2rem;
+  margin: 0;
+  color: #222;
+}
+
+.trainer-specialty {
+  font-size: 1.2rem;
+  margin: 5px 0 0 0;
+  color: #555;
+  font-weight: normal;
+}
+
+.trainer-rating {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.stars {
+  display: flex;
+  margin-right: 10px;
+}
+
+.star {
+  color: #FFB800;
+  font-size: 1.2rem;
+  margin-right: 3px;
+}
+
+.star.empty {
+  color: #ccc;
+}
+
+.review-count {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.trainer-stats {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #444;
+}
+
+.stat {
+  margin: 0 5px;
+}
+
+.stat-icon {
+  margin: 0 5px;
+  font-size: 1.2rem;
+}
+
+.trainer-bio {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #444;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.header h2 {
+  margin-bottom: 40px;
+}
+.trainers-row {
+  display: flex;
+  flex-wrap: wrap;          /* allow wrapping on smaller screens */
+  justify-content: center;  /* center the cards */
+  gap: 20px;                /* spacing between cards */
+}
+
